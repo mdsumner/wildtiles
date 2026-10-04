@@ -2,9 +2,9 @@
 #SBATCH --job-name=wildtiles-backfill
 #SBATCH --account=pawsey1362
 #SBATCH --partition=work
-#SBATCH --time=04:00:00
-#SBATCH --cpus-per-task=36
-#SBATCH --mem=64G
+#SBATCH --time=24:00:00
+#SBATCH --cpus-per-task=128
+#SBATCH --mem=230G
 #
 # Explicit backfill tier: same code path as the nightly scron tick
 # (the frozen shim pulls main, repo run.sh does everything) with more
@@ -18,5 +18,6 @@
 # any other -- resubmit to continue the drain. Politeness gauge is the
 # 503 rate in the run log: rare is fine, clustered means back off.
 
-export WILDTILES_WORKERS=${WILDTILES_WORKERS:-32}
+export WILDTILES_WORKERS=${WILDTILES_WORKERS:-70}
 exec bash "$HOME/wildtiles-ops/run.sh"
+
