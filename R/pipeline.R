@@ -133,6 +133,10 @@ set_gdal_envs <- function() {
     AWS_S3_ENDPOINT = "projects.pawsey.org.au",
     AWS_VIRTUAL_HOSTING = "NO",
     AWS_NO_SIGN_REQUEST = "NO",
+    ## per-PROCESS block cache: the default is 5 percent of PHYSICAL
+    ## node RAM, blind to cgroup limits -- N workers doing real raster
+    ## work each fill toward that and OOM the job. Bound it explicitly.
+    GDAL_CACHEMAX = Sys.getenv("WILDTILES_GDAL_CACHE_MB", "256"),
     CPL_VSIL_USE_TEMP_FILE_FOR_RANDOM_WRITE = "YES",
     GDAL_HTTP_MAX_RETRY = "4",
     GDAL_HTTP_RETRY_DELAY = "10"
