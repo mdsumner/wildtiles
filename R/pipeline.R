@@ -34,7 +34,7 @@ SPECS <- list(
   ## seed region with centroid in the AAT (44d38'E-136d11'E and
   ## 142d02'E-160E, continent only). Blocks derived in code: densified
   ## bbox -> tile index range + one whole tile ring (point regions
-  ## become 3x3; mawson carries bechervaise, dome_c_north spans 35 km).
+  ## become 3x3; mawson carries bechervaise, dome_c_north spans 11 km).
   list(region_id = "casey_bay",
        zone = 38L, res = 10, cols = 60:62, rows = 347:349),
   list(region_id = "amundsen_bay",
@@ -76,7 +76,7 @@ SPECS <- list(
   list(region_id = "petersen_bank",
        zone = 49L, res = 10, cols = 44:46, rows = 370:372),
   list(region_id = "dome_c_north",
-       zone = 51L, res = 10, cols = 47:52, rows = 223:229),
+       zone = 51L, res = 10, cols = 50:53, rows = 227:230),
   list(region_id = "sabrina_coast",
        zone = 51L, res = 10, cols = 36:38, rows = 365:367),
   list(region_id = "porpoise_bay",
